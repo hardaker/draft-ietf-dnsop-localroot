@@ -3,7 +3,7 @@ title: "Populating resolvers with the root zone"
 abbrev: "LocalRoot"
 category: std
 
-docname: draft-wkumari-dnsop-localroot-bcp-latest
+docname: draft-ietf-dnsop-localroot-latest
 submissiontype: IETF
 consensus: true
 v: 3
@@ -21,8 +21,7 @@ venue:
   type: "Working Group"
   mail: "dnsop@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/dnsop/"
-  github: "https://github.com/wkumari/draft-wkumari-dnsop-localroot-bcp"
-  latest: "https://wkumari.github.io/draft-wkumari-dnsop-localroot-bcp/draft-wkumari-dnsop-localroot-bcp.html"
+  github: "https://github.com/hardaker/draft-ietf-dnsop-localroot"
 
 author:
   -
@@ -86,7 +85,7 @@ informative:
     target: http://ant.isi.edu/~hardaker/papers/2018-02-ndss-analyzing-root-privacy.pdf
   CACHEME:
     title: "Cache Me If You Can: Effects of DNS Time-to-Live"
-    target:https://urldefense.us/v2/url?u=https-3A__dl.acm.org_doi_10.1145_3355369.3355568&d=DwICaQ&c=qzHnJIRvjI6L-clJH8JwLQvf_Iq43fzikf6aoxZgMb8&r=0c5g_jBisMd0Mvrv260WjCsDo_lphr-fsVao5L9S4DI&m=s1JdyiOQHVU6xmMD0D5X8CHrMvlXv-56EAtJMOCwtefKceFy4xIdjZNmRFVB-kxK&s=RfEZq5od8R14_q_sXhRGJ1Bx58LCoijs4XGDA_P072Y&e=
+    target: "https://dl.acm.org/doi/10.1145/3355369.3355568"
     author:
       -
         name: Giovane Moura
@@ -576,16 +575,6 @@ decision.
 is here to help answer questions that have been raised during the development
 of this document, and to help clarify the intent of the document. It is intentionally written in a more informal style than the rest of the document... well, this isn't strictly true - it's not intentionally less formal, it's just that I really didn't want to bother making it more formal :-)
 
-## Why is this a BCP and not a Proposed Standard?!
-{:numbered="false"}
-It's not. We initially thought it should be a BCP, but
-discussions with the WG quickly convinced us that resolver operators should be
-able to make the decision themselves. The draft name
-(draft-wkumari-dnsop-localroot-bcp) does currently contain "bcp", but when this
-is adopted we plan on changing the name to "draft-ietf-dnsop-localroot" (or
-similar). We don't want to change it now, as that would just confuse
-things further (like the DT "Search Email Archives" functionality, etc.)
-
 ## Does this document require new functionality in resolvers?
 {:numbered="false"}
 No. Almost all resolvers already implement the concepts described in this
@@ -604,7 +593,9 @@ implementations may choose to implement
 optional enhancements, and not a requirement.
 
 ## So, isn't this just RFC 8806?!
-{:numbered="false"} No. Many resolvers already implement the behavior
+{:numbered="false"}
+
+No. Many resolvers already implement the behavior
 described in {{RFC8806}}, but are not strictly compliant with
 {{RFC8806}}. Hence, the reason for restating the goals into expected
 behavior rather than specifying a required, exact implementation.

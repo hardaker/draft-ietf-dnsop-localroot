@@ -4,16 +4,12 @@
 
 This is the working area for the individual Internet-Draft, "Making LocalRoot a Best Current Practice".
 
-* [Editor's Copy](https://wkumari.github.io/draft-wkumari-dnsop-localroot-bcp/#go.draft-wkumari-dnsop-localroot-bcp.html)
-* [Datatracker Page](https://datatracker.ietf.org/doc/draft-wkumari-dnsop-localroot-bcp)
-* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-wkumari-dnsop-localroot-bcp)
-* [Compare Editor's Copy to Individual Draft](https://wkumari.github.io/draft-wkumari-dnsop-localroot-bcp/#go.draft-wkumari-dnsop-localroot-bcp.diff)
-
+* [Datatracker Page](https://datatracker.ietf.org/doc/draft-ietf-dnsop-localroot)
 
 ## Contributing
 
 See the
-[guidelines for contributions](https://github.com/wkumari/draft-wkumari-dnsop-localroot-bcp/blob/main/CONTRIBUTING.md).
+[guidelines for contributions](https://github.com/hardaker/draft-ietf-dnsop-localroot/blob/main/CONTRIBUTING.md).
 
 The contributing file also has tips on how to make contributions, if you
 don't already know how to do that.
